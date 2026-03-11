@@ -1,0 +1,72 @@
+# Job 4 - Wage Calculator Pro
+
+## Latest Update (March 11, 2026)
+- Rebuilt with full calendar UI
+- Multiple shifts per day support
+- Work diary notes per shift
+- Double pay checkbox (2x multiplier)
+- Overtime checkbox (1.5x multiplier)
+- Fixed: Syntax error (ni earnings → niEarnings)
+- Fixed: showSetup function missing
+
+## Versions
+
+### V1 - LocalStorage (Primary)
+- **Location:** `/home/jay/Documents/Scripts/AI/openclaw/job4/index.html`
+- **Storage:** XOR encrypted JSON in localStorage
+- **PIN key:** `wagecalc_pin_hash`
+- **Data key:** `wagecalc_data`
+
+### V2 - Separate Storage
+- **Location:** `/home/jay/Documents/Scripts/AI/openclaw/job4/v2/index.html`
+- **Storage:** Separate localStorage for parallel use
+- **PIN key:** `wagecalc2_pin_hash`
+- **Data key:** `wagecalc2_data`
+
+---
+
+## Features
+
+✅ **Calendar View**
+- Monthly calendar grid
+- Day dots for shifts
+- Click to add/view shifts
+- Today highlight
+
+✅ **Multiple Shifts Per Day**
+- Add unlimited shifts per day
+- Each shift has own: time, hours, rate, notes
+- Shows gross/net per shift
+
+✅ **Work Diary**
+- Notes field per shift
+- Expandable shift details
+- Shows tax/NI breakdown
+
+✅ **Pay Multipliers**
+- Double Pay checkbox (2x)
+- Overtime checkbox (1.5x)
+
+✅ **Multi-Employer**
+- Add employers with custom rates
+- Color-coded employer tags
+- Filter by employer
+
+✅ **Tax & Deductions**
+- UK Auto Tax & NI
+- Manual tax % option
+- UC deduction %
+- Pension %
+- Student Loan
+
+✅ **Security**
+- PIN (4-8 chars) with SHA-256 hash
+
+✅ **Export/Import**
+- JSON copy/paste
+- Download backup
+
+✅ **UI**
+- Dark theme
+- Stats dashboard
+- Monthly breakdown
